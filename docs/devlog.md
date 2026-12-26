@@ -3,6 +3,11 @@
 
 Here I track development progress, updates, challenges and other stuff learnt throughout this project. 
 
+
+## Table of Contents
+
+- [Session 01 - Project Initialization](#session-01---project-initialization)
+
 ## Session 01 - Project Initialization
 
 ### Objectives
