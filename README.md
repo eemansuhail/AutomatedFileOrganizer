@@ -4,13 +4,14 @@
 
 **Start Date**: 26 December, 2026
 
+
 Developed within Visual Studio Code, coded in Python. 
 
 This is a command-line tool designed to automatically organize files within a directory based on their file types, such as: PDF, DOCX, MD, etc. 
 
 ## Quick Overview
 
-This projet aims to simplify management through filesystem automation while developing Python programming and software development skills. 
+This project aims to simplify management through filesystem automation while developing Python programming and software development skills. 
 
 ## Planned Features
 
@@ -23,6 +24,7 @@ This projet aims to simplify management through filesystem automation while deve
 - [ ] Error handling
 - [ ] Activity logging
 - [ ] Duplicate file detection using SHA-256
+
 
 - [ ] Include code demo once project is completed. 
 
@@ -46,7 +48,7 @@ This README.md file serves as a introduction to the project.
 
 Development progress, updates, and changes will be tracked in the [development log](docs/development-log.md) file. Each development session will be dated and linked for easy navigation. 
 
-### Notes 
+## Notes 
 
 - `.gitignore` file generated using AI. 
 
