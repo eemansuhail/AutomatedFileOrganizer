@@ -1,0 +1,30 @@
+
+# Development Log
+
+Here I track development progress, updates, challenges and other stuff learnt throughout this project. 
+
+## Session 01 - Project Initialization
+
+### Objectives
+
+- Establish the project structure.
+- Initialize Git version control.
+- Define project requirements.
+- Set up technical documentation.
+
+### Implementation
+
+- N/A
+
+### Problems and Solutions
+
+- N/A
+
+### Stuff Learned
+
+- N/A
+
+### Next Steps
+
+- Research important python topics required to succeed in this project. 
+- Implement starter code. 
