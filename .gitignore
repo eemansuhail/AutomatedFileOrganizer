@@ -23,7 +23,7 @@ Thumbs.db
 *.log
 
 # Local test files
-test_files/
+test-files/
 
 # Testing cache
 .pytest_cache/
