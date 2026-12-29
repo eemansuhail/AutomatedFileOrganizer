@@ -6,3 +6,5 @@ This document contains technical concepts, research, useful references, and obse
 ## VSCODE Notes
 
 - To allow user input while running code, run the file within the terminal instead of outside. 
+
+## Pathlib

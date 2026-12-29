@@ -9,8 +9,8 @@ def main() -> None:
 
     try:
 
-        content = target_path.read_text()
-        print("Directory found!")
+        content = target_path.exists()
+        print("Directory found! \n")
 
         for item in target_path.iterdir():
 
