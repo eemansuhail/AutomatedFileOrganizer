@@ -12,9 +12,21 @@ def main() -> None:
         content = target_path.exists()
         print("Directory found! \n")
 
-        for item in target_path.iterdir():
+        file_count = 0
 
-            print(item.name)
+        for i in target_path.iterdir():
+
+            file_count = file_count + 1
+            print(i.name)
+
+            
+        print("\nNumber of files: ", file_count)
+
+        if file_count == 0:
+
+            print("Directory is empty!")
+
+        
     
     except FileNotFoundError:
 

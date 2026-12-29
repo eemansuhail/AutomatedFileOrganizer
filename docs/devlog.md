@@ -6,11 +6,11 @@ Here I track development progress, updates, challenges and other stuff learnt th
 
 ## Table of Contents
 
-- [Session 01 - Project Initialization](#session-01---project-initialization)
-- [Session 02 - Directory Scanning](#session-02---directory-scanning)
+- [Project Initialization](#project-initialization)
+- [Directory Scanning](#directory-scanning)
 
 
-## Session 01 - Project Initialization
+## Project Initialization
 **Date**: 25 December, 2026
 
 ### Objectives
@@ -38,7 +38,7 @@ Here I track development progress, updates, challenges and other stuff learnt th
 - Implement starter code. 
 
 
-## Session 02 - Directory Scanning
+## Directory Scanning
 **Date**: 28 December, 2026
 
 ### Objectives
